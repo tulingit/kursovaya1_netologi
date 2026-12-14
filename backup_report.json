@@ -1,0 +1,18 @@
+{
+  "gruppa": "PD-164",
+  "istochnik": {
+    "api": "cataas.com",
+    "tekst": "meow"
+  },
+  "fajl": {
+    "imya": "meow.jpg",
+    "razmer_lokalnyj_bajt": 84155,
+    "razmer_na_diske_bajt": 84155,
+    "put_na_diske": "/PD-164/meow.jpg",
+    "md5": "4176c2b5744d542dc3bf364feeefab1f"
+  },
+  "yandeks_disk": {
+    "sozdan": "2026-12-14T13:34:47+00:00",
+    "izmenen": "2026-12-14T13:34:47+00:00"
+  }
+}
